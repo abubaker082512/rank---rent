@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #6b21a8; /* Purple 800 */
+  --color-primary-light: #9333ea; /* Purple 600 */
+  --color-secondary: #000000;
+  --color-accent: #f3e8ff; /* Purple 100 */
+}
+
+@layer base {
+  body {
+    @apply bg-white text-black antialiased;
+  }
+}
